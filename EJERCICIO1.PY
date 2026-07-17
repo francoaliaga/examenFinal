@@ -1,0 +1,7 @@
+VAR1 = "HOLA "
+
+VAR2 = "FRANKO!"
+
+FRASE = VAR1 + VAR2
+
+print(FRASE)
